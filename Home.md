@@ -8,6 +8,9 @@ The web_scraping project is using pythons famous scrapy framework to crawl and s
 * python 3 installed
 * Scrapy installed
 * Little bit of Xpath selectors knowledge
+# Why Scrapy?
+Scrapy is a python framework built on top of the "Twisted "- an asynchronous networking framework which gives it the speed and asynchronus execution.- Got  the reason why scrapy is blazing fast :1st_place_medal: 
+
 
 # Play time with scrapy
 Scrapy provides some tools that will help you to experiment some of the common tasks of scraping
