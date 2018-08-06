@@ -38,6 +38,12 @@ Bikes is a simple project which will help to collect the data that will let you 
 ### Scrapy Spiders
 Spiders are classes which define how a certain site (or a group of sites) will be scraped, including how to perform the crawl (i.e. follow links) and how to extract structured data from their pages (i.e. scraping items). In other words, Spiders are the place where you define the custom behaviour for crawling and parsing pages for a particular site (or, in some cases, a group of sites.<br>
 All the scrapy spiders are organised in the Spiders folder.
+Creation of the spider using the default template
+<pre><code>
+scrapy genspider hondaspy bikewale.com/honda-bikes
+</pre><code>
+
+
 Breakdown of the "hondaspy.py " spider
 ```python
 # -*- coding: utf-8 -*-
